@@ -119,13 +119,34 @@ src/ecoprice/
 | [docs/DATA_COLLECTION.md](docs/DATA_COLLECTION.md) | 抓取流程、HTTP 细节、三平台解析实现、降级与清洗规则 |
 | [docs/VISUALIZATION.md](docs/VISUALIZATION.md) | 6 类图表的维度/编码/取数、配色规范、网页布局与数据契约 |
 
+## 分支与协作流程
+
+本仓库以 `main` 为发布主干，`dev` 为开发线。**新功能一律走 feature 分支 + PR，评审通过后才合并进 `main`**：
+
+```bash
+git checkout -b feature/<功能名>          # ① 从 main 拉分支
+#   ... 在分支上写代码 ...
+git commit -am "feat: ..."
+git push -u origin feature/<功能名>        # ② 推分支
+gh pr create --base main --head feature/<功能名> --title "..." --body "..."   # ③ 开 PR
+#   ④ 评审 + CI 通过后
+gh pr merge --squash                      # ⑤ 合并进 main
+```
+
+约定要点：
+
+- **合并是评审的结果**，评审未通过不合并；PR 未通过前不得直接推 `main`
+- 分支命名 `feature/<功能名>`，提交信息用 `feat:` / `fix:` / `docs:` 前缀
+- PR 描述需写清改动动机、影响范围与验证方式
+- `main` 保持随时可发布状态，不接受未评审的直接提交
+
 ## 测试
 
 ```bash
 python -m pytest tests/ -q
 ```
 
-18 个用例覆盖清洗解析、去重聚类、评分排序、趋势计算与端到端流程。
+20 个用例覆盖清洗解析、去重聚类、评分排序、趋势计算与端到端流程。
 
 ## 接入真实数据
 
