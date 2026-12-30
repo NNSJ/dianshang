@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ecoprice · 电商商品价格采集与对比</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">EP</span>
+    <div>
+      <h1>ecoprice</h1>
+      <p>电商商品价格自动化采集与对比工具</p>
+    </div>
+  </div>
+  <div class="platforms">
+    <label><input type="checkbox" class="plat" value="jd" checked> 京东</label>
+    <label><input type="checkbox" class="plat" value="taobao" checked> 淘宝/天猫</label>
+    <label><input type="checkbox" class="plat" value="pdd" checked> 拼多多</label>
+  </div>
+</header>
+
+<main class="layout">
+  <section class="panel search-panel">
+    <h2>关键词采集</h2>
+    <form id="search-form">
+      <input id="keyword" type="text" value="无线耳机" placeholder="输入商品关键词，例如：无线耳机" autocomplete="off">
+      <div class="row">
+        <label class="mini">每平台条数
+          <input id="limit" type="number" value="15" min="3" max="40">
+        </label>
+        <label class="mini checkbox">
+          <input id="offline" type="checkbox"> 离线仿真模式
+        </label>
+        <button id="run-btn" type="submit">开始采集</button>
+      </div>
+    </form>
+    <div id="status" class="status idle">等待运行 — 页面已加载初始化示例数据</div>
+    <pre id="run-log" class="runlog"></pre>
+  </section>
+
+  <section class="panel sample-panel">
+    <h2>初始化示例：输入数据 → 结果数据</h2>
+    <div class="sample-tabs">
+      <button class="tab active" data-tab="input">输入数据示例</button>
+      <button class="tab" data-tab="result">对应结果示例</button>
+    </div>
+    <pre id="sample-box" class="sample-box"></pre>
+    <p class="hint" id="sample-hint"></p>
+  </section>
+</main>
+
+<section class="panel stats-panel" id="stats-panel">
+  <h2>采集概览</h2>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section class="panel">
+  <h2>价格趋势图表</h2>
+  <div class="chart-grid">
+    <div class="chart-card">
+      <h3>平台均价趋势</h3>
+      <div id="chart-trend" class="chart"></div>
+    </div>
+    <div class="chart-card">
+      <h3>各平台价格区间</h3>
+      <div id="chart-platform" class="chart"></div>
+    </div>
+    <div class="chart-card">
+      <h3>性价比得分 TOP10</h3>
+      <div id="chart-value" class="chart"></div>
+    </div>
+    <div class="chart-card">
+      <h3>价格-评分-销量分布</h3>
+      <div id="chart-scatter" class="chart"></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>商品横向对比（按价格从低到高）</h2>
+  <div class="table-wrap">
+    <table id="compare-table">
+      <thead>
+        <tr>
+          <th>#</th><th>商品</th><th>价格</th><th>平台</th><th>店铺评分</th>
+          <th>销量</th><th>性价比</th><th>推荐标注</th><th>趋势</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" id="cross-panel">
+  <h2>同款跨平台价差（省钱机会）</h2>
+  <div class="table-wrap">
+    <table id="cross-table">
+      <thead><tr><th>商品</th><th>各平台价格</th><th>最低价</th><th>可省</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="panel" id="warn-panel" hidden>
+  <h2>运行提示</h2>
+  <ul id="warn-list" class="warn-list"></ul>
+</section>
+
+<footer class="foot">
+  <span>ecoprice v1.0.0 · 采集 → 清洗去重 → 价格排序 → 性价比评分 → 趋势图表</span>
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

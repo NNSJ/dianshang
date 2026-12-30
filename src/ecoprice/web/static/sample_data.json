@@ -1,0 +1,3265 @@
+{
+  "keyword": "无线耳机",
+  "input_example": [
+    {
+      "platform": "jd",
+      "product_id": "jd-7ea76bf8a0",
+      "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+      "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+      "price": 141.61,
+      "sales": 3513,
+      "shop_name": "专营店生活馆",
+      "shop_rating": 4.6,
+      "source": "offline"
+    },
+    {
+      "platform": "jd",
+      "product_id": "jd-44985352f8",
+      "title": "【京东自营】联想 无线耳机 空间音频 旗舰版 B6",
+      "clean_title": "联想 无线耳机 空间音频 旗舰版 B6",
+      "price": 155.44,
+      "sales": 1822,
+      "shop_name": "官方旗舰店严选店",
+      "shop_rating": 4.4,
+      "source": "offline"
+    },
+    {
+      "platform": "jd",
+      "product_id": "jd-71b5e92537",
+      "title": "网易严选 无线耳机 骨传导 标准版 F7",
+      "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+      "price": 57.19,
+      "sales": 788,
+      "shop_name": "工厂直供电器专卖店",
+      "shop_rating": 4.7,
+      "source": "offline"
+    },
+    {
+      "platform": "taobao",
+      "product_id": "taobao-9bbfd8695f",
+      "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+      "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7",
+      "price": 55.09,
+      "sales": 1787,
+      "shop_name": "优选好店电器专卖店",
+      "shop_rating": 4.9,
+      "source": "offline"
+    },
+    {
+      "platform": "pdd",
+      "product_id": "pdd-71b5e92537",
+      "title": "网易严选 无线耳机 骨传导 标准版 F7",
+      "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+      "price": 44.83,
+      "sales": 1992,
+      "shop_name": "自营专区生活馆",
+      "shop_rating": 4.6,
+      "source": "offline"
+    },
+    {
+      "platform": "jd",
+      "product_id": "jd-9bbfd8695f",
+      "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+      "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7",
+      "price": 65.5,
+      "sales": 235,
+      "shop_name": "官方旗舰店严选店",
+      "shop_rating": 4.4,
+      "source": "offline"
+    },
+    {
+      "platform": "taobao",
+      "product_id": "taobao-71b5e92537",
+      "title": "网易严选 无线耳机 骨传导 标准版 F7",
+      "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+      "price": 56.9,
+      "sales": 1143,
+      "shop_name": "工厂直供电器专卖店",
+      "shop_rating": 4.7,
+      "source": "offline"
+    },
+    {
+      "platform": "pdd",
+      "product_id": "pdd-ff1482849c",
+      "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+      "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+      "price": 71.96,
+      "sales": 686,
+      "shop_name": "自营专区生活馆",
+      "shop_rating": 4.6,
+      "source": "offline"
+    },
+    {
+      "platform": "jd",
+      "product_id": "jd-ff1482849c",
+      "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+      "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+      "price": 79.8,
+      "sales": 1944,
+      "shop_name": "优选好店电器专卖店",
+      "shop_rating": 4.9,
+      "source": "offline"
+    }
+  ],
+  "result_example": {
+    "keyword": "无线耳机",
+    "generated_at": "2026-12-30T08:53:57",
+    "platforms": [
+      "jd",
+      "taobao",
+      "pdd"
+    ],
+    "stats": {
+      "raw_count": 32,
+      "cleaned_count": 32,
+      "group_count": 6,
+      "duplicate_removed": 26,
+      "sources": [
+        "jd:offline",
+        "taobao:offline",
+        "pdd:offline"
+      ],
+      "platform_stats": {
+        "jd": {
+          "count": 10,
+          "min_price": 57.19,
+          "max_price": 224.73,
+          "avg_price": 148.49,
+          "avg_rating": 4.58,
+          "total_sales": 20190
+        },
+        "taobao": {
+          "count": 12,
+          "min_price": 55.09,
+          "max_price": 228.9,
+          "avg_price": 148.15,
+          "avg_rating": 4.67,
+          "total_sales": 36327
+        },
+        "pdd": {
+          "count": 10,
+          "min_price": 44.83,
+          "max_price": 180.62,
+          "avg_price": 133.33,
+          "avg_rating": 4.67,
+          "total_sales": 47071
+        }
+      },
+      "best_value": "网易严选 无线耳机 骨传导 标准版 F7",
+      "cheapest": "网易严选 无线耳机 骨传导 标准版 F7",
+      "cross_platform_groups": 6
+    },
+    "warnings": [
+      "[jd] 使用离线仿真数据（真实抓取被平台风控拦截）",
+      "[taobao] 使用离线仿真数据（真实抓取被平台风控拦截）",
+      "[pdd] 使用离线仿真数据（真实抓取被平台风控拦截）"
+    ],
+    "stages": {
+      "raw": [
+        {
+          "platform": "jd",
+          "product_id": "jd-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "price": 57.19,
+          "sales": 788,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-9bbfd8695f",
+          "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "price": 65.5,
+          "sales": 235,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "price": 79.8,
+          "sales": 1944,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-7ea76bf8a0",
+          "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+          "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+          "price": 141.61,
+          "sales": 3513,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-44985352f8",
+          "title": "【京东自营】联想 无线耳机 空间音频 旗舰版 B6",
+          "clean_title": "联想 无线耳机 空间音频 旗舰版 B6",
+          "price": 155.44,
+          "sales": 1822,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-c4a4647ee8",
+          "title": "新品上市 罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "price": 161.06,
+          "sales": 3130,
+          "shop_name": "京东自营数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-da6aa3288e",
+          "title": "华为 无线耳机 主动降噪 专业版 A7",
+          "clean_title": "华为 无线耳机 主动降噪 专业版 A7",
+          "price": 188.29,
+          "sales": 2014,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-eceaacab30",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "price": 202.35,
+          "sales": 504,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-4ebd0d1210",
+          "title": "索尼 无线耳机 长续航 标准版 C2",
+          "clean_title": "索尼 无线耳机 长续航 标准版 C2",
+          "price": 208.89,
+          "sales": 1028,
+          "shop_name": "官方旗舰店数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-415af4e7ef",
+          "title": "【京东自营】安克 无线耳机 低延迟游戏 标准版 D2",
+          "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2",
+          "price": 224.73,
+          "sales": 5212,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-9bbfd8695f",
+          "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "price": 55.09,
+          "sales": 1787,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "price": 56.9,
+          "sales": 1143,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "price": 72.63,
+          "sales": 1026,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-01d8605748",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 专业版 E6",
+          "clean_title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+          "price": 112.4,
+          "sales": 2938,
+          "shop_name": "京东自营数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-4de121e88d",
+          "title": "索尼 无线耳机 长续航 专业版 C7",
+          "clean_title": "索尼 无线耳机 长续航 专业版 C7",
+          "price": 124.8,
+          "sales": 792,
+          "shop_name": "官方旗舰店数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-7ea76bf8a0",
+          "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+          "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+          "price": 149.36,
+          "sales": 4129,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-44985352f8",
+          "title": "【京东自营】联想 无线耳机 空间音频 旗舰版 B6",
+          "clean_title": "联想 无线耳机 空间音频 旗舰版 B6",
+          "price": 178.75,
+          "sales": 1156,
+          "shop_name": "自营专区电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-c4a4647ee8",
+          "title": "新品上市 罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "price": 182.02,
+          "sales": 6744,
+          "shop_name": "品牌直营官方店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-eceaacab30",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "price": 191.34,
+          "sales": 2877,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-415af4e7ef",
+          "title": "【京东自营】安克 无线耳机 低延迟游戏 标准版 D2",
+          "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2",
+          "price": 203.01,
+          "sales": 3502,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-4ebd0d1210",
+          "title": "索尼 无线耳机 长续航 标准版 C2",
+          "clean_title": "索尼 无线耳机 长续航 标准版 C2",
+          "price": 222.54,
+          "sales": 7279,
+          "shop_name": "自营专区电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-da6aa3288e",
+          "title": "华为 无线耳机 主动降噪 专业版 A7",
+          "clean_title": "华为 无线耳机 主动降噪 专业版 A7",
+          "price": 228.9,
+          "sales": 2954,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "price": 44.83,
+          "sales": 1992,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "price": 71.96,
+          "sales": 686,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-4de121e88d",
+          "title": "索尼 无线耳机 长续航 专业版 C7",
+          "clean_title": "索尼 无线耳机 长续航 专业版 C7",
+          "price": 111.51,
+          "sales": 2772,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-01d8605748",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 专业版 E6",
+          "clean_title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+          "price": 122.5,
+          "sales": 4857,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-c4a4647ee8",
+          "title": "新品上市 罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "price": 145.84,
+          "sales": 2594,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-7ea76bf8a0",
+          "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+          "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+          "price": 148.31,
+          "sales": 5314,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-eceaacab30",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "price": 155.36,
+          "sales": 4998,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-415af4e7ef",
+          "title": "【京东自营】安克 无线耳机 低延迟游戏 标准版 D2",
+          "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2",
+          "price": 172.15,
+          "sales": 6664,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        }
+      ],
+      "cleaned": [
+        {
+          "platform": "jd",
+          "product_id": "jd-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "price": 57.19,
+          "sales": 788,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-9bbfd8695f",
+          "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "price": 65.5,
+          "sales": 235,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "price": 79.8,
+          "sales": 1944,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-7ea76bf8a0",
+          "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+          "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+          "price": 141.61,
+          "sales": 3513,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-44985352f8",
+          "title": "【京东自营】联想 无线耳机 空间音频 旗舰版 B6",
+          "clean_title": "联想 无线耳机 空间音频 旗舰版 B6",
+          "price": 155.44,
+          "sales": 1822,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-c4a4647ee8",
+          "title": "新品上市 罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "price": 161.06,
+          "sales": 3130,
+          "shop_name": "京东自营数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-da6aa3288e",
+          "title": "华为 无线耳机 主动降噪 专业版 A7",
+          "clean_title": "华为 无线耳机 主动降噪 专业版 A7",
+          "price": 188.29,
+          "sales": 2014,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-eceaacab30",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "price": 202.35,
+          "sales": 504,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-4ebd0d1210",
+          "title": "索尼 无线耳机 长续航 标准版 C2",
+          "clean_title": "索尼 无线耳机 长续航 标准版 C2",
+          "price": 208.89,
+          "sales": 1028,
+          "shop_name": "官方旗舰店数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "jd",
+          "product_id": "jd-415af4e7ef",
+          "title": "【京东自营】安克 无线耳机 低延迟游戏 标准版 D2",
+          "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2",
+          "price": 224.73,
+          "sales": 5212,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-9bbfd8695f",
+          "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "price": 55.09,
+          "sales": 1787,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "price": 56.9,
+          "sales": 1143,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "price": 72.63,
+          "sales": 1026,
+          "shop_name": "官方旗舰店严选店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-01d8605748",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 专业版 E6",
+          "clean_title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+          "price": 112.4,
+          "sales": 2938,
+          "shop_name": "京东自营数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-4de121e88d",
+          "title": "索尼 无线耳机 长续航 专业版 C7",
+          "clean_title": "索尼 无线耳机 长续航 专业版 C7",
+          "price": 124.8,
+          "sales": 792,
+          "shop_name": "官方旗舰店数码专营店",
+          "shop_rating": 4.4,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-7ea76bf8a0",
+          "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+          "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+          "price": 149.36,
+          "sales": 4129,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-44985352f8",
+          "title": "【京东自营】联想 无线耳机 空间音频 旗舰版 B6",
+          "clean_title": "联想 无线耳机 空间音频 旗舰版 B6",
+          "price": 178.75,
+          "sales": 1156,
+          "shop_name": "自营专区电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-c4a4647ee8",
+          "title": "新品上市 罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "price": 182.02,
+          "sales": 6744,
+          "shop_name": "品牌直营官方店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-eceaacab30",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "price": 191.34,
+          "sales": 2877,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-415af4e7ef",
+          "title": "【京东自营】安克 无线耳机 低延迟游戏 标准版 D2",
+          "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2",
+          "price": 203.01,
+          "sales": 3502,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-4ebd0d1210",
+          "title": "索尼 无线耳机 长续航 标准版 C2",
+          "clean_title": "索尼 无线耳机 长续航 标准版 C2",
+          "price": 222.54,
+          "sales": 7279,
+          "shop_name": "自营专区电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "taobao",
+          "product_id": "taobao-da6aa3288e",
+          "title": "华为 无线耳机 主动降噪 专业版 A7",
+          "clean_title": "华为 无线耳机 主动降噪 专业版 A7",
+          "price": 228.9,
+          "sales": 2954,
+          "shop_name": "专营店生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "clean_title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "price": 44.83,
+          "sales": 1992,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "price": 71.96,
+          "sales": 686,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-4de121e88d",
+          "title": "索尼 无线耳机 长续航 专业版 C7",
+          "clean_title": "索尼 无线耳机 长续航 专业版 C7",
+          "price": 111.51,
+          "sales": 2772,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-01d8605748",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 专业版 E6",
+          "clean_title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+          "price": 122.5,
+          "sales": 4857,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-c4a4647ee8",
+          "title": "新品上市 罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "price": 145.84,
+          "sales": 2594,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-7ea76bf8a0",
+          "title": "【百亿补贴】京造 无线耳机 骨传导 标准版 F8",
+          "clean_title": "京造 无线耳机 骨传导 标准版 F8",
+          "price": 148.31,
+          "sales": 5314,
+          "shop_name": "工厂直供电器专卖店",
+          "shop_rating": 4.7,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-eceaacab30",
+          "title": "【京东自营】格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+          "price": 155.36,
+          "sales": 4998,
+          "shop_name": "优选好店电器专卖店",
+          "shop_rating": 4.9,
+          "source": "offline"
+        },
+        {
+          "platform": "pdd",
+          "product_id": "pdd-415af4e7ef",
+          "title": "【京东自营】安克 无线耳机 低延迟游戏 标准版 D2",
+          "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2",
+          "price": 172.15,
+          "sales": 6664,
+          "shop_name": "自营专区生活馆",
+          "shop_rating": 4.6,
+          "source": "offline"
+        }
+      ],
+      "dropped": [],
+      "sources": [
+        "jd:offline",
+        "taobao:offline",
+        "pdd:offline"
+      ]
+    },
+    "items": [
+      {
+        "rank": 1,
+        "key": "9e31b71ea2",
+        "title": "网易严选 无线耳机 骨传导 标准版 F7",
+        "price": 44.83,
+        "platform": "pdd",
+        "product_id": "pdd-71b5e92537",
+        "url": "https://example-pdd.com/item/71b5e92537",
+        "shop_name": "自营专区生活馆",
+        "shop_rating": 4.6,
+        "review_count": 1922,
+        "sales": 1992,
+        "image": null,
+        "source": "offline",
+        "value_score": 66.66,
+        "tags": [
+          "全网最低价",
+          "跨平台省105元"
+        ],
+        "offers": [
+          {
+            "platform": "pdd",
+            "product_id": "pdd-71b5e92537",
+            "title": "网易严选 无线耳机 骨传导 标准版 F7",
+            "url": "https://example-pdd.com/item/71b5e92537",
+            "price": 44.83,
+            "sales": 1992,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 1922,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "网易严选 无线耳机 骨传导 标准版 F7"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-71b5e92537",
+            "title": "网易严选 无线耳机 骨传导 标准版 F7",
+            "url": "https://example-taobao.com/item/71b5e92537",
+            "price": 56.9,
+            "sales": 1143,
+            "shop_name": "工厂直供电器专卖店",
+            "shop_rating": 4.7,
+            "review_count": 1829,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "网易严选 无线耳机 骨传导 标准版 F7"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-71b5e92537",
+            "title": "网易严选 无线耳机 骨传导 标准版 F7",
+            "url": "https://example-jd.com/item/71b5e92537",
+            "price": 57.19,
+            "sales": 788,
+            "shop_name": "工厂直供电器专卖店",
+            "shop_rating": 4.7,
+            "review_count": 1592,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "网易严选 无线耳机 骨传导 标准版 F7"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-7ea76bf8a0",
+            "title": "京造 无线耳机 骨传导 标准版 F8",
+            "url": "https://example-jd.com/item/7ea76bf8a0",
+            "price": 141.61,
+            "sales": 3513,
+            "shop_name": "专营店生活馆",
+            "shop_rating": 4.6,
+            "review_count": 3293,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "京造 无线耳机 骨传导 标准版 F8"
+          },
+          {
+            "platform": "pdd",
+            "product_id": "pdd-7ea76bf8a0",
+            "title": "京造 无线耳机 骨传导 标准版 F8",
+            "url": "https://example-pdd.com/item/7ea76bf8a0",
+            "price": 148.31,
+            "sales": 5314,
+            "shop_name": "工厂直供电器专卖店",
+            "shop_rating": 4.7,
+            "review_count": 3696,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "京造 无线耳机 骨传导 标准版 F8"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-7ea76bf8a0",
+            "title": "京造 无线耳机 骨传导 标准版 F8",
+            "url": "https://example-taobao.com/item/7ea76bf8a0",
+            "price": 149.36,
+            "sales": 4129,
+            "shop_name": "专营店生活馆",
+            "shop_rating": 4.6,
+            "review_count": 3021,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "京造 无线耳机 骨传导 标准版 F8"
+          }
+        ],
+        "spread": 104.53,
+        "best_platform": "pdd",
+        "trend": {
+          "uid": "pdd:pdd-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "platform": "pdd",
+          "current": 44.83,
+          "low": 44.83,
+          "high": 52.1,
+          "avg": 48.65,
+          "change_pct": -12.24,
+          "direction": "down",
+          "volatility": 3.27,
+          "samples": 30,
+          "synthetic": true
+        }
+      },
+      {
+        "rank": 2,
+        "key": "e55ce40bc5",
+        "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+        "price": 55.09,
+        "platform": "taobao",
+        "product_id": "taobao-9bbfd8695f",
+        "url": "https://example-taobao.com/item/9bbfd8695f",
+        "shop_name": "优选好店电器专卖店",
+        "shop_rating": 4.9,
+        "review_count": 3609,
+        "sales": 1787,
+        "image": null,
+        "source": "offline",
+        "value_score": 94.92,
+        "tags": [
+          "高性价比",
+          "口碑之选",
+          "跨平台省174元"
+        ],
+        "offers": [
+          {
+            "platform": "taobao",
+            "product_id": "taobao-9bbfd8695f",
+            "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+            "url": "https://example-taobao.com/item/9bbfd8695f",
+            "price": 55.09,
+            "sales": 1787,
+            "shop_name": "优选好店电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 3609,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-9bbfd8695f",
+            "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+            "url": "https://example-jd.com/item/9bbfd8695f",
+            "price": 65.5,
+            "sales": 235,
+            "shop_name": "官方旗舰店严选店",
+            "shop_rating": 4.4,
+            "review_count": 221,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "苹果 无线耳机 主动降噪 至尊版 A7"
+          },
+          {
+            "platform": "pdd",
+            "product_id": "pdd-da6aa3288e",
+            "title": "华为 无线耳机 主动降噪 专业版 A7",
+            "url": "https://example-pdd.com/item/da6aa3288e",
+            "price": 180.26,
+            "sales": 8787,
+            "shop_name": "优选好店电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 7241,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "华为 无线耳机 主动降噪 专业版 A7"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-da6aa3288e",
+            "title": "华为 无线耳机 主动降噪 专业版 A7",
+            "url": "https://example-jd.com/item/da6aa3288e",
+            "price": 188.29,
+            "sales": 2014,
+            "shop_name": "优选好店电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 2413,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "华为 无线耳机 主动降噪 专业版 A7"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-da6aa3288e",
+            "title": "华为 无线耳机 主动降噪 专业版 A7",
+            "url": "https://example-taobao.com/item/da6aa3288e",
+            "price": 228.9,
+            "sales": 2954,
+            "shop_name": "专营店生活馆",
+            "shop_rating": 4.6,
+            "review_count": 3184,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "华为 无线耳机 主动降噪 专业版 A7"
+          }
+        ],
+        "spread": 173.81,
+        "best_platform": "taobao",
+        "trend": {
+          "uid": "taobao:taobao-9bbfd8695f",
+          "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "platform": "taobao",
+          "current": 55.09,
+          "low": 55.09,
+          "high": 67.26,
+          "avg": 61.55,
+          "change_pct": -17.65,
+          "direction": "down",
+          "volatility": 6.23,
+          "samples": 30,
+          "synthetic": true
+        }
+      },
+      {
+        "rank": 3,
+        "key": "84fb63fdc4",
+        "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+        "price": 71.96,
+        "platform": "pdd",
+        "product_id": "pdd-ff1482849c",
+        "url": "https://example-pdd.com/item/ff1482849c",
+        "shop_name": "自营专区生活馆",
+        "shop_rating": 4.6,
+        "review_count": 804,
+        "sales": 686,
+        "image": null,
+        "source": "offline",
+        "value_score": 61.57,
+        "tags": [
+          "跨平台省107元"
+        ],
+        "offers": [
+          {
+            "platform": "pdd",
+            "product_id": "pdd-ff1482849c",
+            "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+            "url": "https://example-pdd.com/item/ff1482849c",
+            "price": 71.96,
+            "sales": 686,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 804,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-ff1482849c",
+            "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+            "url": "https://example-taobao.com/item/ff1482849c",
+            "price": 72.63,
+            "sales": 1026,
+            "shop_name": "官方旗舰店严选店",
+            "shop_rating": 4.4,
+            "review_count": 759,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-ff1482849c",
+            "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+            "url": "https://example-jd.com/item/ff1482849c",
+            "price": 79.8,
+            "sales": 1944,
+            "shop_name": "优选好店电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 3653,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "戴尔 无线耳机 空间音频 尊享版 B5"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-44985352f8",
+            "title": "联想 无线耳机 空间音频 旗舰版 B6",
+            "url": "https://example-jd.com/item/44985352f8",
+            "price": 155.44,
+            "sales": 1822,
+            "shop_name": "官方旗舰店严选店",
+            "shop_rating": 4.4,
+            "review_count": 3603,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "联想 无线耳机 空间音频 旗舰版 B6"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-44985352f8",
+            "title": "联想 无线耳机 空间音频 旗舰版 B6",
+            "url": "https://example-taobao.com/item/44985352f8",
+            "price": 178.75,
+            "sales": 1156,
+            "shop_name": "自营专区电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 2612,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "联想 无线耳机 空间音频 旗舰版 B6"
+          }
+        ],
+        "spread": 106.79,
+        "best_platform": "pdd",
+        "trend": {
+          "uid": "pdd:pdd-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "platform": "pdd",
+          "current": 71.96,
+          "low": 71.96,
+          "high": 83.64,
+          "avg": 78.1,
+          "change_pct": -12.23,
+          "direction": "down",
+          "volatility": 3.27,
+          "samples": 30,
+          "synthetic": true
+        }
+      },
+      {
+        "rank": 4,
+        "key": "630bd39a62",
+        "title": "索尼 无线耳机 长续航 专业版 C7",
+        "price": 111.51,
+        "platform": "pdd",
+        "product_id": "pdd-4de121e88d",
+        "url": "https://example-pdd.com/item/4de121e88d",
+        "shop_name": "自营专区生活馆",
+        "shop_rating": 4.6,
+        "review_count": 3880,
+        "sales": 2772,
+        "image": null,
+        "source": "offline",
+        "value_score": 66.26,
+        "tags": [
+          "跨平台省111元"
+        ],
+        "offers": [
+          {
+            "platform": "pdd",
+            "product_id": "pdd-4de121e88d",
+            "title": "索尼 无线耳机 长续航 专业版 C7",
+            "url": "https://example-pdd.com/item/4de121e88d",
+            "price": 111.51,
+            "sales": 2772,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 3880,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "索尼 无线耳机 长续航 专业版 C7"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-4de121e88d",
+            "title": "索尼 无线耳机 长续航 专业版 C7",
+            "url": "https://example-taobao.com/item/4de121e88d",
+            "price": 124.8,
+            "sales": 792,
+            "shop_name": "官方旗舰店数码专营店",
+            "shop_rating": 4.4,
+            "review_count": 644,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "索尼 无线耳机 长续航 专业版 C7"
+          },
+          {
+            "platform": "pdd",
+            "product_id": "pdd-4ebd0d1210",
+            "title": "索尼 无线耳机 长续航 标准版 C2",
+            "url": "https://example-pdd.com/item/4ebd0d1210",
+            "price": 180.62,
+            "sales": 8407,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 15340,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "索尼 无线耳机 长续航 标准版 C2"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-4ebd0d1210",
+            "title": "索尼 无线耳机 长续航 标准版 C2",
+            "url": "https://example-jd.com/item/4ebd0d1210",
+            "price": 208.89,
+            "sales": 1028,
+            "shop_name": "官方旗舰店数码专营店",
+            "shop_rating": 4.4,
+            "review_count": 2093,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "索尼 无线耳机 长续航 标准版 C2"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-4ebd0d1210",
+            "title": "索尼 无线耳机 长续航 标准版 C2",
+            "url": "https://example-taobao.com/item/4ebd0d1210",
+            "price": 222.54,
+            "sales": 7279,
+            "shop_name": "自营专区电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 15425,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "索尼 无线耳机 长续航 标准版 C2"
+          }
+        ],
+        "spread": 111.03,
+        "best_platform": "pdd",
+        "trend": {
+          "uid": "pdd:pdd-4de121e88d",
+          "title": "索尼 无线耳机 长续航 专业版 C7",
+          "platform": "pdd",
+          "current": 111.51,
+          "low": 111.51,
+          "high": 129.6,
+          "avg": 121.02,
+          "change_pct": -12.24,
+          "direction": "down",
+          "volatility": 3.26,
+          "samples": 30,
+          "synthetic": true
+        }
+      },
+      {
+        "rank": 5,
+        "key": "969d95337e",
+        "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+        "price": 112.4,
+        "platform": "taobao",
+        "product_id": "taobao-01d8605748",
+        "url": "https://example-taobao.com/item/01d8605748",
+        "shop_name": "京东自营数码专营店",
+        "shop_rating": 4.4,
+        "review_count": 2055,
+        "sales": 2938,
+        "image": null,
+        "source": "offline",
+        "value_score": 57.2,
+        "tags": [
+          "跨平台省90元"
+        ],
+        "offers": [
+          {
+            "platform": "taobao",
+            "product_id": "taobao-01d8605748",
+            "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+            "url": "https://example-taobao.com/item/01d8605748",
+            "price": 112.4,
+            "sales": 2938,
+            "shop_name": "京东自营数码专营店",
+            "shop_rating": 4.4,
+            "review_count": 2055,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "格力 无线耳机 Hi-Res认证 专业版 E6"
+          },
+          {
+            "platform": "pdd",
+            "product_id": "pdd-01d8605748",
+            "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+            "url": "https://example-pdd.com/item/01d8605748",
+            "price": 122.5,
+            "sales": 4857,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 4915,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "格力 无线耳机 Hi-Res认证 专业版 E6"
+          },
+          {
+            "platform": "pdd",
+            "product_id": "pdd-eceaacab30",
+            "title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+            "url": "https://example-pdd.com/item/eceaacab30",
+            "price": 155.36,
+            "sales": 4998,
+            "shop_name": "优选好店电器专卖店",
+            "shop_rating": 4.9,
+            "review_count": 5015,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-eceaacab30",
+            "title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+            "url": "https://example-taobao.com/item/eceaacab30",
+            "price": 191.34,
+            "sales": 2877,
+            "shop_name": "专营店生活馆",
+            "shop_rating": 4.6,
+            "review_count": 5260,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-eceaacab30",
+            "title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+            "url": "https://example-jd.com/item/eceaacab30",
+            "price": 202.35,
+            "sales": 504,
+            "shop_name": "官方旗舰店严选店",
+            "shop_rating": 4.4,
+            "review_count": 1055,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "格力 无线耳机 Hi-Res认证 尊享版 E4"
+          }
+        ],
+        "spread": 89.95,
+        "best_platform": "taobao",
+        "trend": {
+          "uid": "taobao:taobao-01d8605748",
+          "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+          "platform": "taobao",
+          "current": 112.4,
+          "low": 112.4,
+          "high": 137.23,
+          "avg": 125.58,
+          "change_pct": -17.66,
+          "direction": "down",
+          "volatility": 6.23,
+          "samples": 30,
+          "synthetic": true
+        }
+      },
+      {
+        "rank": 6,
+        "key": "c1c85e3bf8",
+        "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+        "price": 145.84,
+        "platform": "pdd",
+        "product_id": "pdd-c4a4647ee8",
+        "url": "https://example-pdd.com/item/c4a4647ee8",
+        "shop_name": "自营专区生活馆",
+        "shop_rating": 4.6,
+        "review_count": 4702,
+        "sales": 2594,
+        "image": null,
+        "source": "offline",
+        "value_score": 45.61,
+        "tags": [
+          "跨平台省79元"
+        ],
+        "offers": [
+          {
+            "platform": "pdd",
+            "product_id": "pdd-c4a4647ee8",
+            "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+            "url": "https://example-pdd.com/item/c4a4647ee8",
+            "price": 145.84,
+            "sales": 2594,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 4702,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-c4a4647ee8",
+            "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+            "url": "https://example-jd.com/item/c4a4647ee8",
+            "price": 161.06,
+            "sales": 3130,
+            "shop_name": "京东自营数码专营店",
+            "shop_rating": 4.4,
+            "review_count": 5103,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7"
+          },
+          {
+            "platform": "pdd",
+            "product_id": "pdd-415af4e7ef",
+            "title": "安克 无线耳机 低延迟游戏 标准版 D2",
+            "url": "https://example-pdd.com/item/415af4e7ef",
+            "price": 172.15,
+            "sales": 6664,
+            "shop_name": "自营专区生活馆",
+            "shop_rating": 4.6,
+            "review_count": 12405,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-c4a4647ee8",
+            "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+            "url": "https://example-taobao.com/item/c4a4647ee8",
+            "price": 182.02,
+            "sales": 6744,
+            "shop_name": "品牌直营官方店",
+            "shop_rating": 4.9,
+            "review_count": 10531,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "罗技 无线耳机 低延迟游戏 至尊版 D7"
+          },
+          {
+            "platform": "taobao",
+            "product_id": "taobao-415af4e7ef",
+            "title": "安克 无线耳机 低延迟游戏 标准版 D2",
+            "url": "https://example-taobao.com/item/415af4e7ef",
+            "price": 203.01,
+            "sales": 3502,
+            "shop_name": "工厂直供电器专卖店",
+            "shop_rating": 4.7,
+            "review_count": 7441,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2"
+          },
+          {
+            "platform": "jd",
+            "product_id": "jd-415af4e7ef",
+            "title": "安克 无线耳机 低延迟游戏 标准版 D2",
+            "url": "https://example-jd.com/item/415af4e7ef",
+            "price": 224.73,
+            "sales": 5212,
+            "shop_name": "工厂直供电器专卖店",
+            "shop_rating": 4.7,
+            "review_count": 12198,
+            "image": null,
+            "source": "offline",
+            "tags": [
+              "模拟数据"
+            ],
+            "clean_title": "安克 无线耳机 低延迟游戏 标准版 D2"
+          }
+        ],
+        "spread": 78.89,
+        "best_platform": "pdd",
+        "trend": {
+          "uid": "pdd:pdd-c4a4647ee8",
+          "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "platform": "pdd",
+          "current": 145.84,
+          "low": 145.84,
+          "high": 169.5,
+          "avg": 158.28,
+          "change_pct": -12.23,
+          "direction": "down",
+          "volatility": 3.26,
+          "samples": 30,
+          "synthetic": true
+        }
+      }
+    ],
+    "compares": [
+      {
+        "key": "e55ce40bc5",
+        "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+        "prices": {
+          "taobao": 55.09,
+          "jd": 65.5,
+          "pdd": 180.26
+        },
+        "best_platform": "taobao",
+        "best_price": 55.09,
+        "spread": 125.17,
+        "spread_pct": 227.21
+      },
+      {
+        "key": "630bd39a62",
+        "title": "索尼 无线耳机 长续航 专业版 C7",
+        "prices": {
+          "pdd": 111.51,
+          "taobao": 124.8,
+          "jd": 208.89
+        },
+        "best_platform": "pdd",
+        "best_price": 111.51,
+        "spread": 97.38,
+        "spread_pct": 87.33
+      },
+      {
+        "key": "969d95337e",
+        "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+        "prices": {
+          "taobao": 112.4,
+          "pdd": 122.5,
+          "jd": 202.35
+        },
+        "best_platform": "taobao",
+        "best_price": 112.4,
+        "spread": 89.95,
+        "spread_pct": 80.03
+      },
+      {
+        "key": "c1c85e3bf8",
+        "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+        "prices": {
+          "pdd": 145.84,
+          "jd": 161.06,
+          "taobao": 182.02
+        },
+        "best_platform": "pdd",
+        "best_price": 145.84,
+        "spread": 36.18,
+        "spread_pct": 24.81
+      },
+      {
+        "key": "9e31b71ea2",
+        "title": "网易严选 无线耳机 骨传导 标准版 F7",
+        "prices": {
+          "pdd": 44.83,
+          "taobao": 56.9,
+          "jd": 57.19
+        },
+        "best_platform": "pdd",
+        "best_price": 44.83,
+        "spread": 12.36,
+        "spread_pct": 27.57
+      },
+      {
+        "key": "84fb63fdc4",
+        "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+        "prices": {
+          "pdd": 71.96,
+          "taobao": 72.63,
+          "jd": 79.8
+        },
+        "best_platform": "pdd",
+        "best_price": 71.96,
+        "spread": 7.84,
+        "spread_pct": 10.89
+      }
+    ],
+    "trends": [
+      {
+        "uid": "pdd:pdd-71b5e92537",
+        "title": "网易严选 无线耳机 骨传导 标准版 F7",
+        "platform": "pdd",
+        "current": 44.83,
+        "low": 44.83,
+        "high": 52.1,
+        "avg": 48.65,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.27,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-71b5e92537",
+        "title": "网易严选 无线耳机 骨传导 标准版 F7",
+        "platform": "taobao",
+        "current": 56.9,
+        "low": 56.9,
+        "high": 69.47,
+        "avg": 63.57,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-71b5e92537",
+        "title": "网易严选 无线耳机 骨传导 标准版 F7",
+        "platform": "jd",
+        "current": 57.19,
+        "low": 49.87,
+        "high": 61.07,
+        "avg": 54.98,
+        "change_pct": -6.35,
+        "direction": "down",
+        "volatility": 6.45,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-7ea76bf8a0",
+        "title": "京造 无线耳机 骨传导 标准版 F8",
+        "platform": "jd",
+        "current": 141.61,
+        "low": 140.47,
+        "high": 156.97,
+        "avg": 149.49,
+        "change_pct": -9.4,
+        "direction": "down",
+        "volatility": 3.04,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-7ea76bf8a0",
+        "title": "京造 无线耳机 骨传导 标准版 F8",
+        "platform": "pdd",
+        "current": 148.31,
+        "low": 148.31,
+        "high": 172.38,
+        "avg": 160.96,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.27,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-7ea76bf8a0",
+        "title": "京造 无线耳机 骨传导 标准版 F8",
+        "platform": "taobao",
+        "current": 149.36,
+        "low": 149.36,
+        "high": 182.36,
+        "avg": 166.87,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-9bbfd8695f",
+        "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+        "platform": "taobao",
+        "current": 55.09,
+        "low": 55.09,
+        "high": 67.26,
+        "avg": 61.55,
+        "change_pct": -17.65,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-9bbfd8695f",
+        "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+        "platform": "jd",
+        "current": 65.5,
+        "low": 65.5,
+        "high": 70.65,
+        "avg": 67.49,
+        "change_pct": -7.29,
+        "direction": "down",
+        "volatility": 1.67,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-da6aa3288e",
+        "title": "华为 无线耳机 主动降噪 专业版 A7",
+        "platform": "pdd",
+        "current": 180.26,
+        "low": 180.26,
+        "high": 209.51,
+        "avg": 195.64,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.27,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-da6aa3288e",
+        "title": "华为 无线耳机 主动降噪 专业版 A7",
+        "platform": "jd",
+        "current": 188.29,
+        "low": 188.29,
+        "high": 211.82,
+        "avg": 202.19,
+        "change_pct": -11.11,
+        "direction": "down",
+        "volatility": 2.61,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-da6aa3288e",
+        "title": "华为 无线耳机 主动降噪 专业版 A7",
+        "platform": "taobao",
+        "current": 228.9,
+        "low": 228.9,
+        "high": 279.47,
+        "avg": 255.73,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-ff1482849c",
+        "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+        "platform": "pdd",
+        "current": 71.96,
+        "low": 71.96,
+        "high": 83.64,
+        "avg": 78.1,
+        "change_pct": -12.23,
+        "direction": "down",
+        "volatility": 3.27,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-ff1482849c",
+        "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+        "platform": "taobao",
+        "current": 72.63,
+        "low": 72.63,
+        "high": 88.68,
+        "avg": 81.14,
+        "change_pct": -17.65,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-ff1482849c",
+        "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+        "platform": "jd",
+        "current": 79.8,
+        "low": 65.44,
+        "high": 83.6,
+        "avg": 74.81,
+        "change_pct": -3.54,
+        "direction": "down",
+        "volatility": 7.75,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-44985352f8",
+        "title": "联想 无线耳机 空间音频 旗舰版 B6",
+        "platform": "jd",
+        "current": 155.44,
+        "low": 155.44,
+        "high": 185.32,
+        "avg": 176.76,
+        "change_pct": -15.71,
+        "direction": "down",
+        "volatility": 3.93,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-44985352f8",
+        "title": "联想 无线耳机 空间音频 旗舰版 B6",
+        "platform": "taobao",
+        "current": 178.75,
+        "low": 178.75,
+        "high": 218.24,
+        "avg": 199.7,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-4de121e88d",
+        "title": "索尼 无线耳机 长续航 专业版 C7",
+        "platform": "pdd",
+        "current": 111.51,
+        "low": 111.51,
+        "high": 129.6,
+        "avg": 121.02,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.26,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-4de121e88d",
+        "title": "索尼 无线耳机 长续航 专业版 C7",
+        "platform": "taobao",
+        "current": 124.8,
+        "low": 124.8,
+        "high": 152.37,
+        "avg": 139.43,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-4ebd0d1210",
+        "title": "索尼 无线耳机 长续航 标准版 C2",
+        "platform": "pdd",
+        "current": 180.62,
+        "low": 180.62,
+        "high": 209.93,
+        "avg": 196.03,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.27,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-4ebd0d1210",
+        "title": "索尼 无线耳机 长续航 标准版 C2",
+        "platform": "jd",
+        "current": 208.89,
+        "low": 208.89,
+        "high": 250.1,
+        "avg": 234.02,
+        "change_pct": -15.65,
+        "direction": "down",
+        "volatility": 3.9,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-4ebd0d1210",
+        "title": "索尼 无线耳机 长续航 标准版 C2",
+        "platform": "taobao",
+        "current": 222.54,
+        "low": 222.54,
+        "high": 271.71,
+        "avg": 248.63,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-01d8605748",
+        "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+        "platform": "taobao",
+        "current": 112.4,
+        "low": 112.4,
+        "high": 137.23,
+        "avg": 125.58,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-01d8605748",
+        "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+        "platform": "pdd",
+        "current": 122.5,
+        "low": 122.5,
+        "high": 142.38,
+        "avg": 132.95,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.26,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-eceaacab30",
+        "title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+        "platform": "pdd",
+        "current": 155.36,
+        "low": 155.36,
+        "high": 180.57,
+        "avg": 168.61,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.26,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-eceaacab30",
+        "title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+        "platform": "taobao",
+        "current": 191.34,
+        "low": 191.34,
+        "high": 233.62,
+        "avg": 213.77,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-eceaacab30",
+        "title": "格力 无线耳机 Hi-Res认证 尊享版 E4",
+        "platform": "jd",
+        "current": 202.35,
+        "low": 202.35,
+        "high": 231.36,
+        "avg": 222.95,
+        "change_pct": -11.27,
+        "direction": "down",
+        "volatility": 2.52,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-c4a4647ee8",
+        "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+        "platform": "pdd",
+        "current": 145.84,
+        "low": 145.84,
+        "high": 169.5,
+        "avg": 158.28,
+        "change_pct": -12.23,
+        "direction": "down",
+        "volatility": 3.26,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-c4a4647ee8",
+        "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+        "platform": "jd",
+        "current": 161.06,
+        "low": 157.3,
+        "high": 177.78,
+        "avg": 168.77,
+        "change_pct": -9.32,
+        "direction": "down",
+        "volatility": 4.17,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "pdd:pdd-415af4e7ef",
+        "title": "安克 无线耳机 低延迟游戏 标准版 D2",
+        "platform": "pdd",
+        "current": 172.15,
+        "low": 172.15,
+        "high": 200.08,
+        "avg": 186.84,
+        "change_pct": -12.24,
+        "direction": "down",
+        "volatility": 3.27,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-c4a4647ee8",
+        "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+        "platform": "taobao",
+        "current": 182.02,
+        "low": 182.02,
+        "high": 222.24,
+        "avg": 203.36,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "taobao:taobao-415af4e7ef",
+        "title": "安克 无线耳机 低延迟游戏 标准版 D2",
+        "platform": "taobao",
+        "current": 203.01,
+        "low": 203.01,
+        "high": 247.86,
+        "avg": 226.81,
+        "change_pct": -17.66,
+        "direction": "down",
+        "volatility": 6.23,
+        "samples": 30,
+        "synthetic": true
+      },
+      {
+        "uid": "jd:jd-415af4e7ef",
+        "title": "安克 无线耳机 低延迟游戏 标准版 D2",
+        "platform": "jd",
+        "current": 224.73,
+        "low": 219.3,
+        "high": 261.56,
+        "avg": 237.96,
+        "change_pct": -13.16,
+        "direction": "down",
+        "volatility": 5.53,
+        "samples": 30,
+        "synthetic": true
+      }
+    ],
+    "trend_series": {
+      "platform": {
+        "pdd": [
+          [
+            "2026-12-01",
+            151.92
+          ],
+          [
+            "2026-12-02",
+            154.02
+          ],
+          [
+            "2026-12-03",
+            154.97
+          ],
+          [
+            "2026-12-04",
+            151.71
+          ],
+          [
+            "2026-12-05",
+            148.58
+          ],
+          [
+            "2026-12-06",
+            146.34
+          ],
+          [
+            "2026-12-07",
+            146.59
+          ],
+          [
+            "2026-12-08",
+            144.66
+          ],
+          [
+            "2026-12-09",
+            145.59
+          ],
+          [
+            "2026-12-10",
+            145.64
+          ],
+          [
+            "2026-12-11",
+            145.3
+          ],
+          [
+            "2026-12-12",
+            146.57
+          ],
+          [
+            "2026-12-13",
+            147.01
+          ],
+          [
+            "2026-12-14",
+            144.45
+          ],
+          [
+            "2026-12-15",
+            145.2
+          ],
+          [
+            "2026-12-16",
+            144.97
+          ],
+          [
+            "2026-12-17",
+            142.25
+          ],
+          [
+            "2026-12-18",
+            141.85
+          ],
+          [
+            "2026-12-19",
+            142.49
+          ],
+          [
+            "2026-12-20",
+            144.43
+          ],
+          [
+            "2026-12-21",
+            143.16
+          ],
+          [
+            "2026-12-22",
+            144.78
+          ],
+          [
+            "2026-12-23",
+            144.99
+          ],
+          [
+            "2026-12-24",
+            144.5
+          ],
+          [
+            "2026-12-25",
+            143.78
+          ],
+          [
+            "2026-12-26",
+            140.84
+          ],
+          [
+            "2026-12-27",
+            138.77
+          ],
+          [
+            "2026-12-28",
+            135.95
+          ],
+          [
+            "2026-12-29",
+            136.63
+          ],
+          [
+            "2026-12-30",
+            133.33
+          ]
+        ],
+        "taobao": [
+          [
+            "2026-12-01",
+            179.91
+          ],
+          [
+            "2026-12-02",
+            180.88
+          ],
+          [
+            "2026-12-03",
+            177.8
+          ],
+          [
+            "2026-12-04",
+            176.4
+          ],
+          [
+            "2026-12-05",
+            176.04
+          ],
+          [
+            "2026-12-06",
+            172.6
+          ],
+          [
+            "2026-12-07",
+            173.9
+          ],
+          [
+            "2026-12-08",
+            175.07
+          ],
+          [
+            "2026-12-09",
+            176.49
+          ],
+          [
+            "2026-12-10",
+            176.19
+          ],
+          [
+            "2026-12-11",
+            174.62
+          ],
+          [
+            "2026-12-12",
+            172.16
+          ],
+          [
+            "2026-12-13",
+            171.92
+          ],
+          [
+            "2026-12-14",
+            169.74
+          ],
+          [
+            "2026-12-15",
+            169.03
+          ],
+          [
+            "2026-12-16",
+            165.79
+          ],
+          [
+            "2026-12-17",
+            163.47
+          ],
+          [
+            "2026-12-18",
+            164.7
+          ],
+          [
+            "2026-12-19",
+            161.24
+          ],
+          [
+            "2026-12-20",
+            158.84
+          ],
+          [
+            "2026-12-21",
+            156.51
+          ],
+          [
+            "2026-12-22",
+            153.86
+          ],
+          [
+            "2026-12-23",
+            154.47
+          ],
+          [
+            "2026-12-24",
+            154.46
+          ],
+          [
+            "2026-12-25",
+            152.2
+          ],
+          [
+            "2026-12-26",
+            150.67
+          ],
+          [
+            "2026-12-27",
+            151.61
+          ],
+          [
+            "2026-12-28",
+            152.47
+          ],
+          [
+            "2026-12-29",
+            154.19
+          ],
+          [
+            "2026-12-30",
+            148.15
+          ]
+        ],
+        "jd": [
+          [
+            "2026-12-01",
+            167.91
+          ],
+          [
+            "2026-12-02",
+            167.63
+          ],
+          [
+            "2026-12-03",
+            166.12
+          ],
+          [
+            "2026-12-04",
+            166.71
+          ],
+          [
+            "2026-12-05",
+            165.71
+          ],
+          [
+            "2026-12-06",
+            164.58
+          ],
+          [
+            "2026-12-07",
+            163.44
+          ],
+          [
+            "2026-12-08",
+            163.44
+          ],
+          [
+            "2026-12-09",
+            163.79
+          ],
+          [
+            "2026-12-10",
+            163.7
+          ],
+          [
+            "2026-12-11",
+            162.57
+          ],
+          [
+            "2026-12-12",
+            161.33
+          ],
+          [
+            "2026-12-13",
+            160.41
+          ],
+          [
+            "2026-12-14",
+            159.53
+          ],
+          [
+            "2026-12-15",
+            158.43
+          ],
+          [
+            "2026-12-16",
+            158.17
+          ],
+          [
+            "2026-12-17",
+            157.29
+          ],
+          [
+            "2026-12-18",
+            156.54
+          ],
+          [
+            "2026-12-19",
+            157.08
+          ],
+          [
+            "2026-12-20",
+            156.07
+          ],
+          [
+            "2026-12-21",
+            154.95
+          ],
+          [
+            "2026-12-22",
+            155.22
+          ],
+          [
+            "2026-12-23",
+            153.79
+          ],
+          [
+            "2026-12-24",
+            153.35
+          ],
+          [
+            "2026-12-25",
+            153.41
+          ],
+          [
+            "2026-12-26",
+            152.78
+          ],
+          [
+            "2026-12-27",
+            152.31
+          ],
+          [
+            "2026-12-28",
+            151.74
+          ],
+          [
+            "2026-12-29",
+            151.75
+          ],
+          [
+            "2026-12-30",
+            148.49
+          ]
+        ]
+      },
+      "items": [
+        {
+          "uid": "pdd:pdd-71b5e92537",
+          "title": "网易严选 无线耳机 骨传导 标准版 F7",
+          "platform": "pdd",
+          "points": [
+            [
+              "2026-12-01",
+              51.08
+            ],
+            [
+              "2026-12-02",
+              51.79
+            ],
+            [
+              "2026-12-03",
+              52.1
+            ],
+            [
+              "2026-12-04",
+              51.01
+            ],
+            [
+              "2026-12-05",
+              49.96
+            ],
+            [
+              "2026-12-06",
+              49.2
+            ],
+            [
+              "2026-12-07",
+              49.29
+            ],
+            [
+              "2026-12-08",
+              48.64
+            ],
+            [
+              "2026-12-09",
+              48.95
+            ],
+            [
+              "2026-12-10",
+              48.97
+            ],
+            [
+              "2026-12-11",
+              48.85
+            ],
+            [
+              "2026-12-12",
+              49.28
+            ],
+            [
+              "2026-12-13",
+              49.43
+            ],
+            [
+              "2026-12-14",
+              48.57
+            ],
+            [
+              "2026-12-15",
+              48.82
+            ],
+            [
+              "2026-12-16",
+              48.74
+            ],
+            [
+              "2026-12-17",
+              47.83
+            ],
+            [
+              "2026-12-18",
+              47.69
+            ],
+            [
+              "2026-12-19",
+              47.91
+            ],
+            [
+              "2026-12-20",
+              48.56
+            ],
+            [
+              "2026-12-21",
+              48.13
+            ],
+            [
+              "2026-12-22",
+              48.68
+            ],
+            [
+              "2026-12-23",
+              48.75
+            ],
+            [
+              "2026-12-24",
+              48.58
+            ],
+            [
+              "2026-12-25",
+              48.34
+            ],
+            [
+              "2026-12-26",
+              47.35
+            ],
+            [
+              "2026-12-27",
+              46.66
+            ],
+            [
+              "2026-12-28",
+              45.71
+            ],
+            [
+              "2026-12-29",
+              45.94
+            ],
+            [
+              "2026-12-30",
+              44.83
+            ]
+          ]
+        },
+        {
+          "uid": "taobao:taobao-9bbfd8695f",
+          "title": "苹果 无线耳机 主动降噪 至尊版 A7",
+          "platform": "taobao",
+          "points": [
+            [
+              "2026-12-01",
+              66.9
+            ],
+            [
+              "2026-12-02",
+              67.26
+            ],
+            [
+              "2026-12-03",
+              66.12
+            ],
+            [
+              "2026-12-04",
+              65.6
+            ],
+            [
+              "2026-12-05",
+              65.46
+            ],
+            [
+              "2026-12-06",
+              64.18
+            ],
+            [
+              "2026-12-07",
+              64.67
+            ],
+            [
+              "2026-12-08",
+              65.1
+            ],
+            [
+              "2026-12-09",
+              65.63
+            ],
+            [
+              "2026-12-10",
+              65.52
+            ],
+            [
+              "2026-12-11",
+              64.94
+            ],
+            [
+              "2026-12-12",
+              64.02
+            ],
+            [
+              "2026-12-13",
+              63.93
+            ],
+            [
+              "2026-12-14",
+              63.12
+            ],
+            [
+              "2026-12-15",
+              62.86
+            ],
+            [
+              "2026-12-16",
+              61.65
+            ],
+            [
+              "2026-12-17",
+              60.79
+            ],
+            [
+              "2026-12-18",
+              61.25
+            ],
+            [
+              "2026-12-19",
+              59.96
+            ],
+            [
+              "2026-12-20",
+              59.07
+            ],
+            [
+              "2026-12-21",
+              58.2
+            ],
+            [
+              "2026-12-22",
+              57.22
+            ],
+            [
+              "2026-12-23",
+              57.44
+            ],
+            [
+              "2026-12-24",
+              57.44
+            ],
+            [
+              "2026-12-25",
+              56.6
+            ],
+            [
+              "2026-12-26",
+              56.03
+            ],
+            [
+              "2026-12-27",
+              56.38
+            ],
+            [
+              "2026-12-28",
+              56.7
+            ],
+            [
+              "2026-12-29",
+              57.34
+            ],
+            [
+              "2026-12-30",
+              55.09
+            ]
+          ]
+        },
+        {
+          "uid": "pdd:pdd-ff1482849c",
+          "title": "戴尔 无线耳机 空间音频 尊享版 B5",
+          "platform": "pdd",
+          "points": [
+            [
+              "2026-12-01",
+              81.99
+            ],
+            [
+              "2026-12-02",
+              83.13
+            ],
+            [
+              "2026-12-03",
+              83.64
+            ],
+            [
+              "2026-12-04",
+              81.88
+            ],
+            [
+              "2026-12-05",
+              80.19
+            ],
+            [
+              "2026-12-06",
+              78.98
+            ],
+            [
+              "2026-12-07",
+              79.12
+            ],
+            [
+              "2026-12-08",
+              78.07
+            ],
+            [
+              "2026-12-09",
+              78.57
+            ],
+            [
+              "2026-12-10",
+              78.6
+            ],
+            [
+              "2026-12-11",
+              78.42
+            ],
+            [
+              "2026-12-12",
+              79.1
+            ],
+            [
+              "2026-12-13",
+              79.34
+            ],
+            [
+              "2026-12-14",
+              77.96
+            ],
+            [
+              "2026-12-15",
+              78.36
+            ],
+            [
+              "2026-12-16",
+              78.24
+            ],
+            [
+              "2026-12-17",
+              76.77
+            ],
+            [
+              "2026-12-18",
+              76.55
+            ],
+            [
+              "2026-12-19",
+              76.9
+            ],
+            [
+              "2026-12-20",
+              77.95
+            ],
+            [
+              "2026-12-21",
+              77.26
+            ],
+            [
+              "2026-12-22",
+              78.14
+            ],
+            [
+              "2026-12-23",
+              78.25
+            ],
+            [
+              "2026-12-24",
+              77.99
+            ],
+            [
+              "2026-12-25",
+              77.6
+            ],
+            [
+              "2026-12-26",
+              76.01
+            ],
+            [
+              "2026-12-27",
+              74.9
+            ],
+            [
+              "2026-12-28",
+              73.37
+            ],
+            [
+              "2026-12-29",
+              73.74
+            ],
+            [
+              "2026-12-30",
+              71.96
+            ]
+          ]
+        },
+        {
+          "uid": "pdd:pdd-4de121e88d",
+          "title": "索尼 无线耳机 长续航 专业版 C7",
+          "platform": "pdd",
+          "points": [
+            [
+              "2026-12-01",
+              127.06
+            ],
+            [
+              "2026-12-02",
+              128.81
+            ],
+            [
+              "2026-12-03",
+              129.6
+            ],
+            [
+              "2026-12-04",
+              126.88
+            ],
+            [
+              "2026-12-05",
+              124.26
+            ],
+            [
+              "2026-12-06",
+              122.39
+            ],
+            [
+              "2026-12-07",
+              122.6
+            ],
+            [
+              "2026-12-08",
+              120.98
+            ],
+            [
+              "2026-12-09",
+              121.76
+            ],
+            [
+              "2026-12-10",
+              121.81
+            ],
+            [
+              "2026-12-11",
+              121.52
+            ],
+            [
+              "2026-12-12",
+              122.58
+            ],
+            [
+              "2026-12-13",
+              122.95
+            ],
+            [
+              "2026-12-14",
+              120.81
+            ],
+            [
+              "2026-12-15",
+              121.43
+            ],
+            [
+              "2026-12-16",
+              121.24
+            ],
+            [
+              "2026-12-17",
+              118.97
+            ],
+            [
+              "2026-12-18",
+              118.63
+            ],
+            [
+              "2026-12-19",
+              119.17
+            ],
+            [
+              "2026-12-20",
+              120.79
+            ],
+            [
+              "2026-12-21",
+              119.73
+            ],
+            [
+              "2026-12-22",
+              121.08
+            ],
+            [
+              "2026-12-23",
+              121.26
+            ],
+            [
+              "2026-12-24",
+              120.85
+            ],
+            [
+              "2026-12-25",
+              120.25
+            ],
+            [
+              "2026-12-26",
+              117.79
+            ],
+            [
+              "2026-12-27",
+              116.06
+            ],
+            [
+              "2026-12-28",
+              113.7
+            ],
+            [
+              "2026-12-29",
+              114.26
+            ],
+            [
+              "2026-12-30",
+              111.51
+            ]
+          ]
+        },
+        {
+          "uid": "taobao:taobao-01d8605748",
+          "title": "格力 无线耳机 Hi-Res认证 专业版 E6",
+          "platform": "taobao",
+          "points": [
+            [
+              "2026-12-01",
+              136.5
+            ],
+            [
+              "2026-12-02",
+              137.23
+            ],
+            [
+              "2026-12-03",
+              134.9
+            ],
+            [
+              "2026-12-04",
+              133.84
+            ],
+            [
+              "2026-12-05",
+              133.57
+            ],
+            [
+              "2026-12-06",
+              130.95
+            ],
+            [
+              "2026-12-07",
+              131.94
+            ],
+            [
+              "2026-12-08",
+              132.83
+            ],
+            [
+              "2026-12-09",
+              133.91
+            ],
+            [
+              "2026-12-10",
+              133.68
+            ],
+            [
+              "2026-12-11",
+              132.49
+            ],
+            [
+              "2026-12-12",
+              130.62
+            ],
+            [
+              "2026-12-13",
+              130.44
+            ],
+            [
+              "2026-12-14",
+              128.79
+            ],
+            [
+              "2026-12-15",
+              128.25
+            ],
+            [
+              "2026-12-16",
+              125.79
+            ],
+            [
+              "2026-12-17",
+              124.02
+            ],
+            [
+              "2026-12-18",
+              124.96
+            ],
+            [
+              "2026-12-19",
+              122.33
+            ],
+            [
+              "2026-12-20",
+              120.51
+            ],
+            [
+              "2026-12-21",
+              118.75
+            ],
+            [
+              "2026-12-22",
+              116.74
+            ],
+            [
+              "2026-12-23",
+              117.2
+            ],
+            [
+              "2026-12-24",
+              117.19
+            ],
+            [
+              "2026-12-25",
+              115.48
+            ],
+            [
+              "2026-12-26",
+              114.32
+            ],
+            [
+              "2026-12-27",
+              115.03
+            ],
+            [
+              "2026-12-28",
+              115.68
+            ],
+            [
+              "2026-12-29",
+              116.98
+            ],
+            [
+              "2026-12-30",
+              112.4
+            ]
+          ]
+        },
+        {
+          "uid": "pdd:pdd-c4a4647ee8",
+          "title": "罗技 无线耳机 低延迟游戏 至尊版 D7",
+          "platform": "pdd",
+          "points": [
+            [
+              "2026-12-01",
+              166.17
+            ],
+            [
+              "2026-12-02",
+              168.47
+            ],
+            [
+              "2026-12-03",
+              169.5
+            ],
+            [
+              "2026-12-04",
+              165.94
+            ],
+            [
+              "2026-12-05",
+              162.52
+            ],
+            [
+              "2026-12-06",
+              160.06
+            ],
+            [
+              "2026-12-07",
+              160.35
+            ],
+            [
+              "2026-12-08",
+              158.22
+            ],
+            [
+              "2026-12-09",
+              159.24
+            ],
+            [
+              "2026-12-10",
+              159.31
+            ],
+            [
+              "2026-12-11",
+              158.93
+            ],
+            [
+              "2026-12-12",
+              160.32
+            ],
+            [
+              "2026-12-13",
+              160.8
+            ],
+            [
+              "2026-12-14",
+              158.0
+            ],
+            [
+              "2026-12-15",
+              158.82
+            ],
+            [
+              "2026-12-16",
+              158.56
+            ],
+            [
+              "2026-12-17",
+              155.59
+            ],
+            [
+              "2026-12-18",
+              155.15
+            ],
+            [
+              "2026-12-19",
+              155.85
+            ],
+            [
+              "2026-12-20",
+              157.98
+            ],
+            [
+              "2026-12-21",
+              156.59
+            ],
+            [
+              "2026-12-22",
+              158.36
+            ],
+            [
+              "2026-12-23",
+              158.59
+            ],
+            [
+              "2026-12-24",
+              158.05
+            ],
+            [
+              "2026-12-25",
+              157.27
+            ],
+            [
+              "2026-12-26",
+              154.05
+            ],
+            [
+              "2026-12-27",
+              151.79
+            ],
+            [
+              "2026-12-28",
+              148.7
+            ],
+            [
+              "2026-12-29",
+              149.44
+            ],
+            [
+              "2026-12-30",
+              145.84
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
